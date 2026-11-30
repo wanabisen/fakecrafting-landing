@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Fake Crafting Co</title>
+<meta name="description" content="Objetos para las orejas. Diseñados, impresos y terminados en Castelló.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #111;
+    --text: #222;
+    --muted: #666;
+    --paper: #fff;
+    --bone: #F3F3F1;
+    --blue: #2116d7;
+    --head: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+    --body: "Space Grotesk", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: var(--bone);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    display: flex; justify-content: center; align-items: center;
+    padding: 32px 16px;
+  }
+  img { display: block; max-width: 100%; }
+
+  main {
+    width: 100%; max-width: 440px;
+    background: var(--paper);
+    padding: 36px 28px 28px;
+    text-align: center;
+  }
+
+  .logo { display: inline-block; text-decoration: none; }
+  .logo img { width: 200px; height: auto; margin: 0 auto; }
+  .logo-text {
+    display: none;
+    font-family: var(--head); font-weight: 600; text-transform: uppercase;
+    font-size: 34px; line-height: .92; text-align: left; color: var(--ink);
+  }
+  .logo-text span { color: var(--blue); display: block; }
+  .logo.fallback img { display: none; }
+  .logo.fallback .logo-text { display: inline-block; }
+
+  .photo { margin: 26px 0 24px; background: var(--bone); aspect-ratio: 4 / 3; overflow: hidden; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; }
+
+  h1 {
+    font-family: var(--head); font-weight: 500; color: var(--ink);
+    font-size: 40px; line-height: .95;
+  }
+  .lead { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+  .links { display: grid; gap: 12px; margin-top: 26px; }
+  .link {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 16px 18px; text-decoration: none;
+    border: 1px solid var(--ink); background: var(--paper); color: var(--ink);
+    font-family: var(--head); font-weight: 600; text-transform: uppercase; font-size: 20px; line-height: 1;
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .link:hover, .link:focus-visible { transform: translate(-3px, -3px); box-shadow: 3px 3px 0 var(--ink); outline: none; }
+  .link.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .link small { font-family: var(--body); font-weight: 400; font-size: 12px; text-transform: none; opacity: .7; }
+
+  footer { margin-top: 24px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+  @media (max-width: 400px) {
+    body { padding: 0; align-items: stretch; }
+    main { padding: 30px 16px 24px; }
+    h1 { font-size: 36px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .link { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <a class="logo" href="https://fakecraftingco.com/" aria-label="The Fake Crafting Company">
+    <img src="https://fakecraftingco.com/wp-content/uploads/2026/09/logowebok-300x90.png" alt="The Fake Crafting Company" width="300" height="90"
+         onerror="this.parentNode.classList.add('fallback')">
+    <span class="logo-text">The Fake<span>Crafting Co</span></span>
+  </a>
+
+  <div class="photo">
+    <img src="https://fakecraftingco.com/wp-content/uploads/2026/09/portada_pendientes_150kb.jpg" alt="Pendientes de The Fake Crafting Co">
+  </div>
+
+  <h1>Objetos para las orejas.</h1>
+  <p class="lead">Diseñados, impresos y terminados en Castelló.</p>
+
+  <nav class="links">
+    <a class="link primary" href="https://fakecraftingco.com/">Web <small>fakecraftingco.com</small></a>
+    <a class="link" href="https://fakecraftingco.com/tienda/">Tienda online <small>→</small></a>
+    <a class="link" href="https://www.instagram.com/thefakecraftingco/" target="_blank" rel="noopener">Instagram <small>@thefakecraftingco</small></a>
+  </nav>
+
+  <footer>Hacemos cosas · Castelló</footer>
+</main>
+</body>
+</html>
