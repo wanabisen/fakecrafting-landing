@@ -69,7 +69,18 @@
     transition: transform .18s ease, box-shadow .18s ease;
   }
   .link:hover, .link:focus-visible { transform: translate(-3px, -3px); box-shadow: 3px 3px 0 var(--ink); outline: none; }
-  .link.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+  .link.ig {
+    justify-content: flex-start; gap: 14px; padding: 20px 18px;
+    background: var(--blue); border-color: var(--blue); color: #fff; font-size: 24px;
+  }
+  .link.ig:hover, .link.ig:focus-visible { box-shadow: 4px 4px 0 var(--ink); }
+  .ig-ico { width: 46px; height: 46px; flex: none; display: grid; place-items: center; background: rgba(255,255,255,.15); }
+  .ig-ico svg { width: 26px; height: 26px; }
+  .ig-txt { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; text-align: left; }
+  .link.ig small { opacity: .8; }
+  .ig-arrow { margin-left: auto; font-family: var(--body); font-size: 18px; }
+  .link.quiet { border-color: #cfcfcc; color: var(--muted); font-size: 17px; padding: 13px 18px; }
+  .link.quiet:hover, .link.quiet:focus-visible { border-color: var(--ink); color: var(--ink); }
   .link small { font-family: var(--body); font-weight: 400; font-size: 12px; text-transform: none; opacity: .7; }
 
   footer { margin-top: 24px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -98,9 +109,13 @@
   <p class="lead">Diseñados, impresos y terminados en Castelló.</p>
 
   <nav class="links">
-    <a class="link primary" href="https://fakecraftingco.com/">Web <small>fakecraftingco.com</small></a>
+    <a class="link ig" href="https://www.instagram.com/thefakecraftingco/" target="_blank" rel="noopener">
+      <span class="ig-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+      <span class="ig-txt">Síguenos en Instagram<small>@thefakecraftingco</small></span>
+      <span class="ig-arrow" aria-hidden="true">↗</span>
+    </a>
     <a class="link" href="https://fakecraftingco.com/tienda/">Tienda online <small>→</small></a>
-    <a class="link" href="https://www.instagram.com/thefakecraftingco/" target="_blank" rel="noopener">Instagram <small>@thefakecraftingco</small></a>
+    <a class="link quiet" href="https://fakecraftingco.com/">Web <small>fakecraftingco.com</small></a>
   </nav>
 
   <footer>Hacemos cosas · Castelló</footer>
